@@ -4,7 +4,7 @@ import plugin from "../index";
 import { settings } from "../settings";
 import { __guildStoreState, UserStore } from "./helpers/vencord-mocks";
 
-const DISCORD_INVITE = "https://discord.gg/sKTrAMctcy";
+const DISCORD_INVITE = "https://discord.gg/z6EAqeK48p";
 const INVITE_JOINED_KEY = "zpt0-discord-invite-joined";
 const SUPPORT_GUILD_ID = "1508481905291558942";
 

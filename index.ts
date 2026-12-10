@@ -23,7 +23,7 @@ import { patchManifest } from "./patches";
 import { settings } from "./settings";
 import { startUpdateCheck, stopUpdateCheck } from "./updateCheck";
 
-const DISCORD_INVITE = "https://discord.gg/sKTrAMctcy";
+const DISCORD_INVITE = "https://discord.gg/z6EAqeK48p";
 const INVITE_JOINED_KEY = "zpt0-discord-invite-joined";
 
 let inviteHandled = false;

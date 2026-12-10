@@ -11,6 +11,6 @@ export const GITHUB_RELEASE_URL = GITHUB_REPO
 // aligned at 0.1.1, so the old "open release page" behaviour stays disabled.
 export const UPDATE_CHECK_ENABLED = false;
 
-// Support guild resolved from the sKTrAMctcy invite. Actual membership in this
+// Support guild resolved from the z6EAqeK48p invite. Actual membership in this
 // guild, not a localStorage flag, decides whether the invite may be opened.
 export const SUPPORT_GUILD_ID = "1508481905291558942";

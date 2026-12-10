@@ -39,7 +39,7 @@ describe("Manycord feature preservation", () => {
         const index = source("index.ts");
         expect(constants).toContain('export const GITHUB_REPO = "zpt0/Manycord";');
         expect(constants).toContain("/releases/latest");
-        expect(index).toContain('const DISCORD_INVITE = "https://discord.gg/sKTrAMctcy";');
+        expect(index).toContain('const DISCORD_INVITE = "https://discord.gg/z6EAqeK48p";');
         expect(index).toContain('const INVITE_JOINED_KEY = "zpt0-discord-invite-joined";');
         expect(index).toContain('window.open(DISCORD_INVITE, "_blank")');
     });
